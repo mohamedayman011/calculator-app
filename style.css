@@ -1,0 +1,253 @@
+:root {
+    --main-bg: hsl(222, 26%, 31%);
+    --toggle-bg: hsl(223, 31%, 20%);
+    --screen-bg: hsl(224, 36%, 15%);
+    --key-controls-bg: hsl(225, 21%, 49%);
+    --key-controls-shadow: hsl(224, 28%, 35%);
+    --key-bg-toggle: hsl(6, 63%, 50%);
+    --key-toggle-shadow: hsl(6, 70%, 34%);
+    --key-bg: hsl(0, 0%, 90%);
+    --key-shadow: hsl(28, 16%, 65%);
+    --color-key: hsl(221, 14%, 31%);
+    --color-controls: hsl(0, 100%, 100%);
+    --color-text: hsl(0, 100%, 100%);
+    --main-transition: all 0.3s ease;
+    --btn-bg-hover: hsl(0, 100%, 100%);
+    --btn-controls-hover: hsl(225, 21%, 60%);
+    --key-bg-toggle-hover: hsl(6, 63%, 55%);
+}
+
+body.theme2 {
+    --main-bg: hsl(0, 0%, 90%);
+    --toggle-bg: hsl(0, 5%, 81%);
+    --screen-bg: hsl(0, 0%, 93%);
+    --key-controls-bg: hsl(185, 42%, 37%);
+    --key-controls-shadow: hsl(185, 58%, 25%);
+    --key-bg-toggle: hsl(25, 98%, 40%);
+    --key-toggle-shadow: hsl(25, 99%, 27%);
+    --key-bg: hsl(45, 7%, 89%);
+    --key-shadow: hsl(35, 11%, 61%);
+    --color-key: hsl(60, 10%, 19%);
+    --color-text: hsl(60, 10%, 19%);
+    --color-controls: hsl(0, 0%, 100%);
+    --btn-bg-hover: hsl(0, 100%, 100%);
+    --btn-controls-hover: hsl(185, 42%, 50%);
+    --key-bg-toggle-hover: hsl(25, 98%, 45%);
+}
+
+body.theme3 {
+    --main-bg: hsl(268, 75%, 9%);
+    --toggle-bg: hsl(268, 71%, 12%);
+    --screen-bg: hsl(268, 71%, 12%);
+    --key-controls-bg: hsl(281, 89%, 26%);
+    --key-controls-shadow: hsl(285, 91%, 52%);
+    --key-bg-toggle: hsl(176, 100%, 44%);
+    --key-toggle-shadow: hsl(177, 92%, 70%);
+    --key-bg: hsl(268, 47%, 21%);
+    --key-shadow: hsl(290, 70%, 36%);
+    --color-key: hsl(52, 100%, 62%);
+    --color-text: hsl(52, 100%, 62%);
+    --color-controls: hsl(0, 0%, 100%);
+    --btn-bg-hover: hsl(285, 91%, 52%);
+    --btn-controls-hover: hsl(281, 89%, 35%);
+    --key-bg-toggle-hover: hsl(176, 100%, 50%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "League Spartan", sans-serif;
+    transition: var(--main-transition);
+}
+
+body {
+    background: var(--main-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: var(--main-transition);
+    position: relative;
+}
+
+.app {
+    max-width: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px 24px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top h1 {
+    color: var(--color-text);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.theme-switcher {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 0.75rem;
+    color: var(--color-text);
+}
+
+.theme-switcher .theme-options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+.theme-switcher .numbers {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+.numbers span {
+    display: block;
+}
+.theme-switcher h3 {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.4px;
+    font-weight: 500;
+}
+.theme-switcher .switch {
+    background: var(--toggle-bg);
+    width: 54px;
+    height: 20px;
+    padding: 3px;
+    border-radius: 12px;
+    position: relative;
+    cursor: pointer;
+    transition: var(--main-transition);
+}
+
+.switch .toggle {
+    position: absolute;
+    top: 3px;
+    left: 20%;
+    transform: translate(-50% , 0);
+    width: 14px;
+    height: 14px;
+    background-color: var(--key-bg-toggle);
+    border-radius: 50%;
+}
+
+.display {
+    height: 100px;
+    background-color: var(--screen-bg);
+    color: var(--color-text);
+    padding: 24px;
+    border-radius: 12px;
+    font-size: 2rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    direction: rtl;
+}
+
+.buttons {
+    background-color: var(--toggle-bg);
+    padding: 24px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, minmax(48px, 1fr));
+    gap: 24px;
+}
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 16px;
+    font-size: 2rem;
+    font-weight: 700;
+    border: none;
+    box-shadow: 0 4px 0 var(--key-shadow);
+    background-color: var(--key-bg);
+    color: var(--color-key);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform box-shadow 0.1s ease-in-out;
+}
+.btn:hover {
+    background-color: var(--btn-bg-hover);
+}
+
+.btn-delete,
+.btn-reset {
+    background-color: var(--key-controls-bg);
+    color: var(--color-controls);
+    box-shadow: 0 4px 0 var(--key-controls-shadow);
+}
+.btn-delete:hover,
+.btn-reset:hover {
+    background-color: var(--btn-controls-hover);
+}
+.btn-reset {
+    grid-column: span 2;
+}
+
+.btn-equal {
+    grid-column: span 2;
+    background-color: var(--key-bg-toggle);
+    color: var(--color-controls);
+    box-shadow: 0 4px 0 var(--key-toggle-shadow);
+}
+.btn:active{
+    transform: translateY(4px);
+    box-shadow: 0 0 0 transparent;
+}
+.btn-equal:hover {
+    background-color: var(--key-bg-toggle-hover);
+}
+
+.notifications{
+    padding: 12px 24px;
+    border-radius: 12px;
+    color: #fff;
+    background-color: hsl(6, 63%, 50%);
+    font-size: 1.5rem;
+    position: absolute;
+    top: 20px;
+    transform: scale(0.5)translateY(-200px);
+}
+
+.notifications.active{
+    transform: scale(1)translateY(0);
+}
+
+@media (max-width: 600px) {
+    .app {
+        gap: 16px;
+    }
+    .display {
+        height: 90px;
+        padding: 16px;
+        border-radius: 12px;
+        font-size: 1.75rem;
+        font-weight: 700;
+    }
+    .buttons {
+        padding: 20px;
+        border-radius: 12px;
+        gap: 16px;
+        font-size: 1.25rem;
+    }
+    .btn {
+        padding: 4px 8px;
+    }
+    .notifications{
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- displays site properly based on user's device -->
+        <link rel="stylesheet" href="./style.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+            rel="stylesheet" />
+
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="./images/favicon-32x32.png" />
+
+        <title>Frontend Mentor | Calculator app</title>
+    </head>
+    <body>
+        <div class="app">
+            <div class="top">
+                <h1>Calc</h1>
+                <div class="theme-switcher">
+                    <h3>theme</h3>
+                    <div class="theme-options">
+                        <div class="numbers">
+                            <span>1</span>
+                            <span>2</span>
+                            <span>3</span>
+                        </div>
+                        <div class="switch" id="switch">
+                            <div class="toggle" id="toggle"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="display">
+                <div class="result" id="result"></div>
+            </div>
+            <div class="buttons">
+                <button class="btn" value="7">7</button>
+                <button class="btn" value="8">8</button>
+                <button class="btn" value="9">9</button>
+                <button class="btn btn-delete">DEL</button>
+                <button class="btn" value="4">4</button>
+                <button class="btn" value="5">5</button>
+                <button class="btn" value="6">6</button>
+                <button class="btn" value="+">+</button>
+                <button class="btn" value="1">1</button>
+                <button class="btn" value="2">2</button>
+                <button class="btn" value="3">3</button>
+                <button class="btn" value="-">-</button>
+                <button class="btn" value=".">.</button>
+                <button class="btn" value="0">0</button>
+                <button class="btn" value="/">/</button>
+                <button class="btn" value="*">x</button>
+                <button class="btn btn-reset">RESET</button>
+                <button class="btn btn-equal">=</button>
+            </div>
+        </div>
+        <div class="notifications">Invalid Process</div>
+        <script src="./main.js"></script>
+    </body>
+</html>
